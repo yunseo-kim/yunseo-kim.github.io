@@ -43,3 +43,7 @@
 - type: threads
   icon: 'fa-brands fa-threads'
   url: 'https://www.threads.net/@yxnseo.k'                   # Fill with your Threads profile link
+
+- type: product-hunt
+  icon: 'fa-brands fa-product-hunt'
+  url: 'https://www.producthunt.com/@yunseo_kim'
