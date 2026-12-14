@@ -1,0 +1,16 @@
+_data/contact.yml
+  h_495200fbbeca45 45-49
+_config.yml
+  h_495200fbbeca45 56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "248242ad8b6b85dc0c21d8d5240777aefe6557ae",
+  "prompts": {},
+  "humans": {
+    "h_495200fbbeca45": {
+      "author": "Yunseo Kim <git@yunseo.kim>"
+    }
+  }
+}
