@@ -49,6 +49,11 @@ notification:
   update_found: አዲስ ይዘት ይገኛል።
   update: አዘምን
 
+theme:
+  light: ነጣ ያለ
+  dark: ጠቆር ያለ
+  system: ሥርዓት
+
 # ----- Posts related labels -----
 
 post:
@@ -60,6 +65,7 @@ post:
   read_time:
     unit: ደቂቃ
     prompt: ንባብ
+  edit: ይህን ልጥፍ ያርትዑ
   relate_posts: ተጨማሪ ንባብ
   share: አጋራ
   button:

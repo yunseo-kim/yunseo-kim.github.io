@@ -46,8 +46,13 @@ not_found:
   statement: Przepraszamy, ten adres URL nie istnieje lub prowadzi do nieistniejącej strony.
 
 notification:
-  update_found: Dostępna jest nowa wersja treści.
+  update_found: Dostępne są nowe treści
   update: Aktualizuj
+
+theme:
+  light: Jasny
+  dark: Ciemny
+  system: Systemowy
 
 # ----- Posts related labels -----
 
@@ -60,6 +65,7 @@ post:
   read_time:
     unit: min
     prompt: czytania
+  edit: Edytuj ten wpis
   relate_posts: Powiązane wpisy
   share: Udostępnij
   button:

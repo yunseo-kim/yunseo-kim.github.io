@@ -46,8 +46,13 @@ not_found:
   statement: Samahani, URL hii haipo au inaelekeza kwenye kitu kisichokuwepo.
 
 notification:
-  update_found: Toleo jipya la maudhui linapatikana.
+  update_found: Maudhui mapya yanapatikana
   update: Sasisha
+
+theme:
+  light: Meupe
+  dark: Meusi
+  system: Mfumo
 
 # ----- Posts related labels -----
 
@@ -60,6 +65,7 @@ post:
   read_time:
     unit: dk
     prompt: kusoma
+  edit: Hariri chapisho hili
   relate_posts: Soma Zaidi
   share: Shiriki
   button:
