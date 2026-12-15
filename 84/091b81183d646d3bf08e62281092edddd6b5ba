@@ -1,0 +1,19 @@
+Gemfile.lock
+  s_e47ce90d53b0be::t_b28d475e393461 1-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "84091b81183d646d3bf08e62281092edddd6b5ba",
+  "prompts": {},
+  "sessions": {
+    "s_e47ce90d53b0be": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8a2c7a63ffetqolZ6ENzvXr64",
+        "model": "k3.1-pro"
+      },
+      "human_author": "Yunseo Kim <git@yunseo.kim>"
+    }
+  }
+}
